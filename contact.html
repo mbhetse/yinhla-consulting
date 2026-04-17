@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Yinhla Consulting Actuarial</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=2" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="yinhla 2.png" alt="Yinhla Consulting Actuarial" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-name">YINHLA</span>
+          <span class="logo-sub">CONSULTING</span>
+          <span class="logo-sub">ACTUARIES</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html" class="nav-cta active">Contact Us</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="page-header-overlay"></div>
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+      <h1>Contact <span class="gold">Us</span></h1>
+      <p>Get in touch to request a report or ask any questions. We respond promptly.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- LEFT: INFO -->
+        <div class="contact-info-panel">
+          <p class="section-label">Get In Touch</p>
+          <h2>We're Here to <span class="gold">Help</span></h2>
+          <p>Whether you're an attorney requesting a report for a client or a claimant seeking assistance, we're ready to help. Contact us via any of the channels below.</p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <h4>Email Us</h4>
+                <a href="mailto:info@yinhlaconsulting.co.za">info@yinhlaconsulting.co.za</a>
+                <p>For detailed enquiries and document submissions</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <h4>WhatsApp Us</h4>
+                <a href="https://wa.me/27815371116?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20an%20actuarial%20report%20from%20Yinhla%20Consulting.">+27 81 537 1116</a>
+                <p>Quick questions and case enquiries</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <h4>Call Us</h4>
+                <a href="tel:+27815371116">+27 81 537 1116</a>
+                <p>Speak directly with our team</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon"><i class="fa-regular fa-clock"></i></div>
+              <div>
+                <h4>Turnaround Time</h4>
+                <strong class="gold">24 Hours</strong>
+                <p>From receipt of all required documents</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accreditation-strip">
+            <i class="fa-solid fa-certificate gold"></i>
+            <p>Actuarial Society of SA RSP #: <strong>RSP202/2025</strong></p>
+          </div>
+        </div>
+
+        <!-- RIGHT: FORM -->
+        <div class="contact-form-panel">
+          <h3>Send Us a Message</h3>
+          <p>Fill in the form and we'll get back to you as soon as possible.</p>
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" placeholder="Your first name" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" placeholder="Your last name" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" placeholder="+27 XX XXX XXXX" />
+            </div>
+            <div class="form-group">
+              <label for="role">I am a *</label>
+              <select id="role" required>
+                <option value="" disabled selected>Select your role</option>
+                <option>Attorney / Legal Practitioner</option>
+                <option>Claimant</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="service">Report Type Required</label>
+              <select id="service">
+                <option value="" disabled selected>Select report type</option>
+                <option>RAF Loss Of Earnings</option>
+                <option>RAF Loss Of Support</option>
+                <option>Medical Negligence Claims</option>
+                <option>Maintenance Claims</option>
+                <option>Other Personal Injury Claims</option>
+                <option>Accrual Valuations</option>
+                <option>IAS 19 Employee Benefits Valuations</option>
+                <option>Not sure / General Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message / Case Details *</label>
+              <textarea id="message" rows="5" placeholder="Tell us about your case or enquiry..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fa-solid fa-circle-check"></i>
+              Thank you! Your message has been sent. We will respond within 24 hours.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK CONTACT STRIP -->
+  <section class="quick-contact-strip">
+    <div class="container">
+      <h3>Prefer to reach out directly?</h3>
+      <div class="quick-buttons">
+        <a href="mailto:info@yinhlaconsulting.co.za" class="quick-btn">
+          <i class="fa-solid fa-envelope"></i>
+          <span>info@yinhlaconsulting.co.za</span>
+        </a>
+        <a href="https://wa.me/27815371116?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20an%20actuarial%20report%20from%20Yinhla%20Consulting." class="quick-btn whatsapp">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp +27 81 537 1116</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="yinhla 2.png" alt="Yinhla Consulting Actuarial" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-name">YINHLA</span>
+          <span class="logo-sub">CONSULTING</span>
+          <span class="logo-sub">ACTUARIES</span>
+        </div>
+          </a>
+          <p>Actuarial consulting firm specialising in quantum of damages for attorneys and claimants across South Africa.</p>
+        </div>
+        <div class="footer-links-col">
+          <h5>Pages</h5>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-links-col">
+          <h5>Services</h5>
+          <a href="services.html">RAF Loss Of Earnings</a>
+          <a href="services.html">RAF Loss Of Support</a>
+          <a href="services.html">Medical Negligence</a>
+          <a href="services.html">Maintenance Claims</a>
+          <a href="services.html">Personal Injury Claims</a>
+          <a href="services.html#accrual-valuations">Accrual Valuations</a>
+          <a href="services.html#ias19">IAS 19 Employee Benefits</a>
+        </div>
+        <div class="footer-links-col">
+          <h5>Contact</h5>
+          <a href="mailto:info@yinhlaconsulting.co.za"><i class="fa-solid fa-envelope"></i> info@yinhlaconsulting.co.za</a>
+          <a href="https://wa.me/27815371116?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20an%20actuarial%20report%20from%20Yinhla%20Consulting."><i class="fa-brands fa-whatsapp"></i> +27 81 537 1116</a>
+          <a href="tel:+27815371116"><i class="fa-solid fa-phone"></i> +27 81 537 1116</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Yinhla Consulting Actuarial. All rights reserved.</p>
+        <p>Actuarial Society of SA RSP #: RSP202/2025</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
